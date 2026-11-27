@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1020">
+
+    <title>PromptCraft | AI Prompt Generator</title>
+
+    <!-- Connect the CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                PromptCraft
+            </a>
+
+            <span class="header-badge">Built for students</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <span class="hero-label">YOUR PERSONAL AI STUDY ASSISTANT</span>
+
+            <h1>
+                Turn your ideas into<br>
+                <span>powerful AI prompts.</span>
+            </h1>
+
+            <p>
+                Create clear and effective prompts for assignments,
+                coding, research, and exam preparation.
+            </p>
+        </section>
+
+        <!-- Main Application -->
+        <section class="workspace">
+
+            <!-- Input Section -->
+            <div class="card">
+
+                <div class="section-heading">
+                    <h2>Build your prompt</h2>
+                    <span class="step">STEP 01</span>
+                </div>
+
+                <form id="promptForm">
+
+                    <!-- Role -->
+                    <div class="form-group">
+                        <label for="role">1. AI Role</label>
+
+                        <input
+                            type="text"
+                            id="role"
+                            placeholder="e.g. Experienced college professor"
+                            required
+                        >
+                    </div>
+
+                    <!-- Task -->
+                    <div class="form-group">
+                        <label for="task">2. Task</label>
+
+                        <textarea
+                            id="task"
+                            placeholder="What do you want the AI to do?"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <!-- Context -->
+                    <div class="form-group">
+                        <label for="context">3. Context</label>
+
+                        <textarea
+                            id="context"
+                            placeholder="Describe your subject, topic, or assignment..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Constraints -->
+                    <div class="form-group">
+                        <label for="constraints">4. Constraints</label>
+
+                        <textarea
+                            id="constraints"
+                            placeholder="e.g. Use simple English and include examples..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Output Format -->
+                    <div class="form-group">
+                        <label for="format">5. Output Format</label>
+
+                        <select id="format">
+                            <option value="Well-structured sections with headings">
+                                Structured sections
+                            </option>
+
+                            <option value="A numbered list">
+                                Numbered list
+                            </option>
+
+                            <option value="A step-by-step explanation">
+                                Step-by-step explanation
+                            </option>
+
+                            <option value="A question-and-answer format">
+                                Question and answer
+                            </option>
+
+                            <option value="A table with clear headings">
+                                Table
+                            </option>
+
+                            <option value="A complete code solution with explanations">
+                                Code with explanation
+                            </option>
+
+                            <option value="A concise paragraph">
+                                Paragraph
+                            </option>
+                        </select>
+                    </div>
+
+                    <!-- Generate Button -->
+                    <button type="submit" class="btn btn-primary">
+                        ✦ Generate Prompt
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- Output Section -->
+            <div class="card output-card">
+
+                <div class="section-heading">
+                    <h2>Generated Prompt</h2>
+                    <span class="status" id="status">Ready</span>
+                </div>
+
+                <!-- Output Box -->
+                <div
+                    class="output-box"
+                    id="output"
+                    aria-live="polite"
+                >
+                    <div class="placeholder">
+                        <span class="placeholder-icon">✧</span>
+
+                        <h3>Your prompt will appear here</h3>
+
+                        <p>
+                            Fill in the five fields and click
+                            Generate Prompt to get started.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Copy and Clear Buttons -->
+                <div class="button-group">
+                    <button
+                        type="button"
+                        class="btn btn-primary"
+                        id="copyBtn"
+                        disabled
+                    >
+                        Copy Prompt
+                    </button>
+
+                    <button
+                        type="button"
+                        class="btn btn-secondary"
+                        id="clearBtn"
+                    >
+                        Clear
+                    </button>
+                </div>
+
+                <!-- Sample Prompt -->
+                <div class="sample-card">
+
+                    <div class="sample-heading">
+                        <span>💡</span>
+                        <h3>Sample Prompt</h3>
+                    </div>
+
+                    <p id="sampleText">
+                        Act as an experienced computer science professor.
+                        Explain the working of a binary search algorithm
+                        to a college student. Use simple English, provide
+                        a step-by-step explanation, include a Python code
+                        example, and present the output in structured sections.
+                    </p>
+
+                    <button
+                        type="button"
+                        class="sample-btn"
+                        id="useSampleBtn"
+                    >
+                        Use Sample
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            Made for better learning with <span>PromptCraft</span>
+            <p>HTML · CSS · JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- Connect the JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+S
